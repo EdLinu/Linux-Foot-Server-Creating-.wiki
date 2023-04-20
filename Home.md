@@ -36,6 +36,14 @@ kdkf is the package manager for the root user.
  
 if using on PowerShell, install Linux foot package for Windows. (Win_Foot-Install.bat)
 
+then open the file and you will see an error 
+
+"ERR 0EE827, cannot find c:/users/make.exe ...
+
+press any key to continue..."
+
+Also install make.exe before running!
+
 see more on our page:
 
 https://footinst.io/info/
